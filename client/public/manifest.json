@@ -1,0 +1,8 @@
+{
+  "short_name": "AI Doctor Dashboard",
+  "name": "AI-Powered Doctor Dashboard",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e40af",
+  "background_color": "#ffffff"
+}

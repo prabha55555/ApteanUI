@@ -1,0 +1,149 @@
+{"level":"info","message":"Server running on port 5000","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:14:20"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:14:20"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:15:11"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:15:11"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:17:55"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:17:55"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:21:46"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:21:46"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:22:13"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:22:13"}
+{"level":"info","message":"Client connected: 8DYo5n364jv4GnKcAAAB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 15:57:02"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:00:52"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:00:52"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:02:08"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:02:08"}
+{"level":"info","message":"New user registered: 123@gmail.com (doctor)","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:03:07"}
+{"level":"info","message":"Client connected: _VGi_vJatnIL7SCCAAAE","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:03:07"}
+{"level":"info","message":"Client disconnected: _VGi_vJatnIL7SCCAAAE","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:04:37"}
+{"level":"info","message":"New user registered: 098@gmail.com (patient)","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:05:03"}
+{"level":"info","message":"Client connected: SEzI1qQ6B46ofeYAAAAG","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:05:03"}
+{"level":"info","message":"Client disconnected: SEzI1qQ6B46ofeYAAAAG","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:05:03"}
+{"level":"info","message":"Client connected: TLDba-6k31BLiMlNAAAI","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:05:03"}
+{"level":"info","message":"Client disconnected: TLDba-6k31BLiMlNAAAI","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:05:12"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:09:57"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:01"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:04"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:07"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:10"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:13"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:19"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:21"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:24"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:27"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:30"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:33"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:36"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:39"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:45"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:49"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:52"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:55"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:10:57"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:01"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:04"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:07"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:10"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:13"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:19"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:22"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:25"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:28"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:31"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:34"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:37"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:40"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:43"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:46"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:48"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:52"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:55"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:11:58"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:01"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:04"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:07"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:10"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:13"}
+{"level":"info","message":"User logged in: 123@gmail.com","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:13"}
+{"level":"info","message":"Client connected: azQKjdE9D0vzeqO8AAAK","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:13"}
+{"level":"info","message":"Client disconnected: azQKjdE9D0vzeqO8AAAK","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:14"}
+{"level":"info","message":"Client connected: -3kNxBbbxpZfQ7ZSAAAM","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:14"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:19"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:22"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:25"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:28"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:31"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:34"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:37"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:40"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:43"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:12:46"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:13:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:14:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:15:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:16:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:17:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:18:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:19:16"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:20:16"}
+{"level":"info","message":"Server running on port 5001","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:00"}
+{"level":"info","message":"Connected to MongoDB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:01"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:10"}
+{"level":"info","message":"Client disconnected: -3kNxBbbxpZfQ7ZSAAAM","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:16"}
+{"level":"info","message":"New user registered: 123@gmail.com (doctor)","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:43"}
+{"level":"info","message":"Client connected: sm4OGSot7TAWUUEyAAAP","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:43"}
+{"level":"info","message":"Client disconnected: sm4OGSot7TAWUUEyAAAP","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:21:57"}
+{"level":"info","message":"User logged in: 123@gmail.com","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:22:02"}
+{"level":"info","message":"Client connected: X4EngzrvCbCovhnPAAAR","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:22:02"}
+{"level":"info","message":"Client disconnected: X4EngzrvCbCovhnPAAAR","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:22:02"}
+{"level":"info","message":"Client connected: RT7xsS8iO_rxOxrMAAAT","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:22:02"}
+{"level":"info","message":"Client disconnected: RT7xsS8iO_rxOxrMAAAT","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:48"}
+{"level":"info","message":"Client connected: ibnybd9iPFhn1_B_AAAX","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:48"}
+{"level":"info","message":"Client disconnected: 8DYo5n364jv4GnKcAAAB","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:49"}
+{"level":"info","message":"Client connected: QXX4JTnDQKRCvhn2AAAb","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:49"}
+{"level":"info","message":"Client disconnected: ibnybd9iPFhn1_B_AAAX","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:58"}
+{"level":"info","message":"Client connected: cfYPJHKO-8If6ajjAAAd","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:59"}
+{"level":"info","message":"Client disconnected: cfYPJHKO-8If6ajjAAAd","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:59"}
+{"level":"info","message":"Client connected: KEXlQYRw6xgTOLFcAAAf","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:31:59"}
+{"level":"info","message":"Client disconnected: KEXlQYRw6xgTOLFcAAAf","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:02"}
+{"level":"info","message":"Client connected: cOKFfSAaDWjpbbCHAAAi","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:03"}
+{"level":"info","message":"Client disconnected: cOKFfSAaDWjpbbCHAAAi","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:07"}
+{"level":"info","message":"Client connected: zoyOrTeYz_Z5zrlNAAAk","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:07"}
+{"level":"info","message":"Client disconnected: zoyOrTeYz_Z5zrlNAAAk","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:12"}
+{"level":"info","message":"User logged in: 123@gmail.com","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:24"}
+{"level":"info","message":"Client connected: RCvcmBeRrTEVrCeEAAAm","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:24"}
+{"level":"info","message":"Client disconnected: RCvcmBeRrTEVrCeEAAAm","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:25"}
+{"level":"info","message":"Client connected: apeDQPDFOQmDGuh8AAAo","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:32:25"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:36:12"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:36:12"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:36:12"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:36:12"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:39"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:39"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:40"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:41"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:41"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:42"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:43"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:43"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:43"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:48"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:37:48"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:38:31"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:38:31"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:38:31"}
+{"level":"info","message":"Fetching all patients","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:38:31"}
+{"level":"info","message":"Client disconnected: apeDQPDFOQmDGuh8AAAo","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:39:07"}
+{"level":"info","message":"New user registered: 13245@gmail.com (patient)","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:39:49"}
+{"level":"info","message":"Client connected: znhixf20j7phe7t2AAAr","service":"ai-doctor-dashboard","timestamp":"2025-09-06 16:39:49"}
